@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Januar Digital</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+body {
+    background: #010105;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+
+.glass {
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.hover-glow:hover {
+    box-shadow: 0 0 20px rgba(0,243,255,0.4);
+    transform: translateY(-3px);
+}
+</style>
+</head>
+
+<body class="min-h-screen px-6 py-10">
+
+<!-- HEADER -->
+<div class="text-center mb-10">
+    <h1 class="text-2xl font-bold font-orbitron">Portfolio Website</h1>
+    <p class="text-gray-400 text-sm mt-2">
+        Beberapa project yang sudah saya kerjakan
+    </p>
+</div>
+
+<!-- GRID PROJECT -->
+<div class="grid gap-4">
+
+    <!-- PROJECT 1 -->
+    <a href="https://jasakonveksi.studiojasadigital.web.id/" target="_blank" class="glass hover-glow p-4 rounded-xl block">
+        <h3 class="font-semibold">Website UMKM Jasa Konveksi</h3>
+        <p class="text-gray-400 text-sm">Landing page + WhatsApp order</p>
+        <p class="text-green-400 text-xs mt-1">🔥 Meningkatkan order 3x</p>
+    </a>
+
+    <!-- PROJECT 2 -->
+    <a href="https://tokosembako.studiojasadigital.my.id/" target="_blank" class="glass hover-glow p-4 rounded-xl block">
+        <h3 class="font-semibold">Website Toko Sembako</h3>
+        <p class="text-gray-400 text-sm">Order + Struk otomatis</p>
+        <p class="text-green-400 text-xs mt-1">🔥 50+ Order dalam 2 minggu</p>
+    </a>
+
+    <!-- PROJECT 3 -->
+    <a href="https://arisan.studiojasadigital.my.id/" target="_blank" class="glass hover-glow p-4 rounded-xl block">
+        <h3 class="font-semibold">App Arisan Online</h3>
+        <p class="text-gray-400 text-sm">Desain futuristik + CTA</p>
+        <p class="text-green-400 text-xs mt-1">🔥 Conversion tinggi</p>
+    </a>
+
+    <!-- PROJECT 4 -->
+    <a href="https://masjidattaqwa.studiojasadigital.my.id/" target="_blank" class="glass hover-glow p-4 rounded-xl block">
+        <h3 class="font-semibold">Manajemen Masjid</h3>
+        <p class="text-gray-400 text-sm">Aplikasi Donas Dan Kegiatan Masjid</p>
+        <p class="text-green-400 text-xs mt-1">🔥 Full Stack</p>
+    </a>
+
+</div>
+
+<!-- CTA SECTION -->
+<div class="mt-10 text-center">
+
+    <p class="text-sm text-gray-400 mb-4">
+        Mau dibuatkan website seperti ini?
+    </p>
+
+    <a href="https://wa.me/6285641612901?text=Halo%20saya%20tertarik%20buat%20website" 
+       class="inline-block px-6 py-3 rounded-full bg-gradient-to-r from-cyan-400 to-blue-500 text-black font-semibold">
+       🚀 Order Sekarang
+    </a>
+
+</div>
+
+</body>
+</html>
